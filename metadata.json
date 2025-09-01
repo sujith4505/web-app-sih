@@ -1,0 +1,5 @@
+{
+  "name": "Smart Student Hub",
+  "description": "A centralized digital platform for comprehensive student activity records in Higher Education Institutions. Students can upload achievements, faculty can verify them, and the system generates a shareable, verified portfolio.",
+  "requestFramePermissions": []
+}
